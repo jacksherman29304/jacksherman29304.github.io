@@ -6,7 +6,7 @@ subtitle: <a href='https://arise-lab-leeds.github.io/'>ARISE Lab, University of 
 
 profile:
   align: right
-  image: jack-sherman-pic.jpg
+  image: jack-sherman-pic-cropped.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
     <p>Electronic & Electrical Eng.<br>University of Leeds<br>UK</p>
