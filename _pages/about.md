@@ -9,7 +9,7 @@ profile:
   image: jack-sherman-pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>MEng Electronic and Electrical Engineer<br>University of Leeds<br>UK</p>
+    <p>MEng Electronic & Electrical Eng.<br>University of Leeds<br>UK</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
