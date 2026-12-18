@@ -7,7 +7,7 @@ first_name: Jack
 middle_name: 
 last_name: Sherman
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
+  Please feel free to reach out using the links above.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
