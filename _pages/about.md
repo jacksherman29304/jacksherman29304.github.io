@@ -6,10 +6,10 @@ subtitle: <a href='https://arise-lab-leeds.github.io/'>ARISE Lab, University of 
 
 profile:
   align: right
-  image: jack-sherman-pic-1.jpg
+  image: jack-sherman-pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>555 University of Leedsr</p>
+    <p>University of Leeds</p>
     <p>Leeds, UK</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -21,9 +21,10 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Temporary Bib
+I am a final year MEng, BEng Electronic and Electrical Engineering (Industrial) student at the University of Leeds.
+My MEng thesis is focused on Electrical Impedance Tomography (EIT) on the da Vinci Research Kit (dVRK).
