@@ -1,14 +1,9 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - jacksherman29304
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - jacksherman29304/dvrk_ctrl_ws
+  - jacksherman29304/jacksherman29304.github.io
+
